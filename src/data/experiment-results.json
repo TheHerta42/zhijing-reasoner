@@ -1,0 +1,6389 @@
+{
+  "graph": {
+    "title": "人工智能史与技术应用知识图谱",
+    "entities": 78,
+    "triples": 94
+  },
+  "splits": {
+    "calib": 12,
+    "test": 48
+  },
+  "calibrator": {
+    "weights": [
+      0.30010581166379785,
+      -0.12295134676237167,
+      0.3545080398066152,
+      0.30010581166379785,
+      0.5780193987356552,
+      -0.4325846882979918,
+      -0.12295134676237167,
+      0.17007757538251317,
+      -0.12295134676237167,
+      -0.12295134676237167,
+      4.285317545101562
+    ],
+    "bias": -2.857716566100081,
+    "threshold": 0.3,
+    "featureNames": [
+      "pathScore",
+      "typeMatch",
+      "cueHit",
+      "coverage",
+      "margin",
+      "hopNorm",
+      "linked",
+      "constraintFit",
+      "relationSupport",
+      "mentionFit",
+      "schemaOk"
+    ]
+  },
+  "calibrationSamples": [
+    {
+      "id": "c01",
+      "label": 1,
+      "predicted": "london",
+      "gold": "london"
+    },
+    {
+      "id": "c02",
+      "label": 1,
+      "predicted": "ai",
+      "gold": "ai"
+    },
+    {
+      "id": "c03",
+      "label": 1,
+      "predicted": "toronto",
+      "gold": "toronto"
+    },
+    {
+      "id": "c04",
+      "label": 1,
+      "predicted": "china",
+      "gold": "china"
+    },
+    {
+      "id": "c05",
+      "label": 1,
+      "predicted": "london",
+      "gold": "london"
+    },
+    {
+      "id": "c06",
+      "label": 1,
+      "predicted": "uk",
+      "gold": "uk"
+    },
+    {
+      "id": "c07",
+      "label": 1,
+      "predicted": "info_theory",
+      "gold": "info_theory"
+    },
+    {
+      "id": "c08",
+      "label": 1,
+      "predicted": "uk",
+      "gold": "uk"
+    },
+    {
+      "id": "c09",
+      "label": 0,
+      "predicted": "turing_award",
+      "gold": null
+    },
+    {
+      "id": "c10",
+      "label": 0,
+      "predicted": null,
+      "gold": null
+    },
+    {
+      "id": "c11",
+      "label": 0,
+      "predicted": "newyork",
+      "gold": null
+    },
+    {
+      "id": "c12",
+      "label": 0,
+      "predicted": "alphago",
+      "gold": null
+    }
+  ],
+  "methods": {
+    "direct": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.205,
+        "abstention": 0,
+        "hallucination": 1,
+        "accuracy": 0.167,
+        "faithfulness": 0,
+        "avgHops": 0
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "deepmind",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "deepmind",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "deepmind",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.18,
+          "calibrated": null,
+          "path": []
+        }
+      ]
+    },
+    "bfs": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.795,
+        "abstention": 0.556,
+        "hallucination": 0.444,
+        "accuracy": 0.75,
+        "faithfulness": 1,
+        "avgHops": 1.341
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.367,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.421,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.902,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.381,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "london"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.381,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "newyork"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.718,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": false,
+          "score": 0.72,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "france",
+          "abstained": false,
+          "correct": false,
+          "score": 0.712,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris",
+            "france"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.711,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "france",
+          "abstained": false,
+          "correct": false,
+          "score": 0.726,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "paris",
+            "france"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.381,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "telaviv"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.393,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.864,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_test",
+          "abstained": false,
+          "correct": false,
+          "score": 0.88,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.83,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.693,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        }
+      ]
+    },
+    "greedy": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.923,
+        "abstention": 0.556,
+        "hallucination": 0.444,
+        "accuracy": 0.854,
+        "faithfulness": 1,
+        "avgHops": 1.646
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.825,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.614,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "berners"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": null,
+          "abstained": true,
+          "correct": false,
+          "score": 0.629,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "turing"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cnn",
+          "abstained": false,
+          "correct": false,
+          "score": 0.689,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_award",
+            "lecun",
+            "cnn"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.424,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.13,
+          "calibrated": null,
+          "path": [
+            "shannon",
+            "bell"
+          ]
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.102,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.139,
+          "calibrated": null,
+          "path": [
+            "bell",
+            "shannon",
+            "info_theory"
+          ]
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.615,
+          "calibrated": null,
+          "path": [
+            "perceptron",
+            "rosenblatt"
+          ]
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_test",
+          "abstained": false,
+          "correct": false,
+          "score": 0.88,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hopfield",
+          "abstained": false,
+          "correct": false,
+          "score": 0.808,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hopfield"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cambridge_uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.984,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    },
+    "astar": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.974,
+        "abstention": 0.444,
+        "hallucination": 0.556,
+        "accuracy": 0.875,
+        "faithfulness": 1,
+        "avgHops": 1.705
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.844,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cnn",
+          "abstained": false,
+          "correct": false,
+          "score": 0.689,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_award",
+            "lecun",
+            "cnn"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.864,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_test",
+          "abstained": false,
+          "correct": false,
+          "score": 0.88,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hassabis",
+          "abstained": false,
+          "correct": false,
+          "score": 0.852,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "hassabis"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cambridge_uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.984,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    },
+    "mcts": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.974,
+        "abstention": 0.444,
+        "hallucination": 0.556,
+        "accuracy": 0.875,
+        "faithfulness": 1,
+        "avgHops": 1.705
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.844,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.689,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "london",
+            "deepmind",
+            "alphago"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.864,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0,
+          "calibrated": null,
+          "path": []
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_test",
+          "abstained": false,
+          "correct": false,
+          "score": 0.88,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "ng",
+          "abstained": false,
+          "correct": false,
+          "score": 0.852,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "ng"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cambridge_uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.984,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    },
+    "ga": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.949,
+        "abstention": 0.556,
+        "hallucination": 0.444,
+        "accuracy": 0.875,
+        "faithfulness": 1,
+        "avgHops": 1.688
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.84,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.844,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.393,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test",
+            "machine_intel"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.864,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.13,
+          "calibrated": null,
+          "path": [
+            "shannon",
+            "bell"
+          ]
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.102,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.139,
+          "calibrated": null,
+          "path": [
+            "bell",
+            "shannon",
+            "info_theory"
+          ]
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.615,
+          "calibrated": null,
+          "path": [
+            "perceptron",
+            "rosenblatt"
+          ]
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "machine_intel",
+          "abstained": false,
+          "correct": false,
+          "score": 0.74,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test",
+            "machine_intel"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": false,
+          "score": 0.852,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "turing"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cambridge_uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.984,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 0.974,
+        "abstention": 0.444,
+        "hallucination": 0.556,
+        "accuracy": 0.875,
+        "faithfulness": 1,
+        "avgHops": 1.667
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": null,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": null,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": null,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": null,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": null,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": null,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": null,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": null,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": null,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": null,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": null,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": null,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.844,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": null,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": null,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "alphago",
+          "abstained": false,
+          "correct": false,
+          "score": 0.689,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "london",
+            "deepmind",
+            "alphago"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_award",
+          "abstained": false,
+          "correct": false,
+          "score": 0.864,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.13,
+          "calibrated": null,
+          "path": [
+            "shannon",
+            "bell"
+          ]
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.102,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.139,
+          "calibrated": null,
+          "path": [
+            "bell",
+            "shannon",
+            "info_theory"
+          ]
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.615,
+          "calibrated": null,
+          "path": [
+            "perceptron",
+            "rosenblatt"
+          ]
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "london",
+          "abstained": false,
+          "correct": false,
+          "score": 0.791,
+          "calibrated": null,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "turing_test",
+          "abstained": false,
+          "correct": false,
+          "score": 0.88,
+          "calibrated": null,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.815,
+          "calibrated": null,
+          "path": [
+            "toronto_u",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "ng",
+          "abstained": false,
+          "correct": false,
+          "score": 0.852,
+          "calibrated": null,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "ng"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": null,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": "cambridge_uk",
+          "abstained": false,
+          "correct": false,
+          "score": 0.984,
+          "calibrated": null,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    },
+    "hybrid_calibrated": {
+      "metrics": {
+        "n": 48,
+        "hitsAt1": 1,
+        "abstention": 1,
+        "hallucination": 0,
+        "accuracy": 1,
+        "faithfulness": 1,
+        "avgHops": 1.646
+      },
+      "cases": [
+        {
+          "id": "t01",
+          "text": "杨立昆出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "paris",
+          "predicted": "paris",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.872,
+          "path": [
+            "lecun",
+            "paris"
+          ]
+        },
+        {
+          "id": "t02",
+          "text": "约书亚·本吉奥任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "montreal_u",
+          "predicted": "montreal_u",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": 0.883,
+          "path": [
+            "bengio",
+            "montreal_u"
+          ]
+        },
+        {
+          "id": "t03",
+          "text": "李飞飞构建了什么数据集？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "imagenet",
+          "predicted": "imagenet",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.872,
+          "path": [
+            "feifei",
+            "imagenet"
+          ]
+        },
+        {
+          "id": "t04",
+          "text": "约翰·霍普菲尔德提出了什么网络？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hopfield_net",
+          "predicted": "hopfield_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.894,
+          "path": [
+            "hopfield",
+            "hopfield_net"
+          ]
+        },
+        {
+          "id": "t05",
+          "text": "朱迪亚·珀尔研发了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "bayes_net",
+          "predicted": "bayes_net",
+          "abstained": false,
+          "correct": true,
+          "score": 0.915,
+          "calibrated": 0.907,
+          "path": [
+            "pearl",
+            "bayes_net"
+          ]
+        },
+        {
+          "id": "t06",
+          "text": "蒂姆·伯纳斯-李提出了什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": 0.867,
+          "path": [
+            "berners",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t07",
+          "text": "中国的首都是哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.976,
+          "calibrated": 0.92,
+          "path": [
+            "china",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t08",
+          "text": "百度位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.899,
+          "calibrated": 0.872,
+          "path": [
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t09",
+          "text": "AlphaGo使用了什么搜索方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "mcts",
+          "predicted": "mcts",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": 0.909,
+          "path": [
+            "alphago",
+            "mcts"
+          ]
+        },
+        {
+          "id": "t10",
+          "text": "卷积神经网络属于哪个领域？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cv",
+          "predicted": "cv",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.91,
+          "path": [
+            "cnn",
+            "cv"
+          ]
+        },
+        {
+          "id": "t11",
+          "text": "图灵奖命名源自谁？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.875,
+          "path": [
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t12",
+          "text": "检索增强生成用于什么目标？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "hallucination",
+          "predicted": "hallucination",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.916,
+          "path": [
+            "rag",
+            "hallucination"
+          ]
+        },
+        {
+          "id": "t13",
+          "text": "赫伯特·西蒙任职于哪所大学？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "cmu",
+          "predicted": "cmu",
+          "abstained": false,
+          "correct": true,
+          "score": 1,
+          "calibrated": 0.883,
+          "path": [
+            "simon",
+            "cmu"
+          ]
+        },
+        {
+          "id": "t14",
+          "text": "约翰·麦卡锡设计了什么语言？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "lisp",
+          "predicted": "lisp",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.877,
+          "path": [
+            "mccarthy",
+            "lisp"
+          ]
+        },
+        {
+          "id": "t15",
+          "text": "杰弗里·辛顿出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.872,
+          "path": [
+            "hinton",
+            "london"
+          ]
+        },
+        {
+          "id": "t16",
+          "text": "李飞飞任教的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.975,
+          "calibrated": 0.86,
+          "path": [
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t17",
+          "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.909,
+          "calibrated": 0.848,
+          "path": [
+            "hassabis",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t18",
+          "text": "提出图灵测试的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.933,
+          "calibrated": 0.851,
+          "path": [
+            "turing_test",
+            "turing",
+            "london"
+          ]
+        },
+        {
+          "id": "t19",
+          "text": "构建ImageNet的学者出生于哪里？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.937,
+          "calibrated": 0.851,
+          "path": [
+            "imagenet",
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t20",
+          "text": "研发AlphaGo的机构位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.918,
+          "calibrated": 0.848,
+          "path": [
+            "alphago",
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t21",
+          "text": "辛顿获得的图灵奖命名源自谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "turing",
+          "predicted": "turing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.848,
+          "path": [
+            "hinton",
+            "turing_award",
+            "turing"
+          ]
+        },
+        {
+          "id": "t22",
+          "text": "知识图谱源于什么设想？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "semantic_web",
+          "predicted": "semantic_web",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.894,
+          "path": [
+            "kg",
+            "semantic_web"
+          ]
+        },
+        {
+          "id": "t23",
+          "text": "多伦多大学位于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.885,
+          "calibrated": 0.85,
+          "path": [
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t24",
+          "text": "吴恩达任职的中国公司位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.935,
+          "calibrated": 0.854,
+          "path": [
+            "ng",
+            "baidu",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t25",
+          "text": "马文·明斯基任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "cambridge_us",
+          "predicted": "cambridge_us",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": 0.861,
+          "path": [
+            "minsky",
+            "mit",
+            "cambridge_us"
+          ]
+        },
+        {
+          "id": "t26",
+          "text": "反向传播支撑了哪一类学习方法？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "dl",
+          "predicted": "dl",
+          "abstained": false,
+          "correct": true,
+          "score": 0.921,
+          "calibrated": 0.892,
+          "path": [
+            "backprop",
+            "dl"
+          ]
+        },
+        {
+          "id": "t27",
+          "text": "提出图灵测试的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": 0.816,
+          "path": [
+            "turing_test",
+            "turing",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t28",
+          "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.977,
+          "calibrated": 0.841,
+          "path": [
+            "hinton",
+            "toronto_u",
+            "toronto",
+            "canada"
+          ]
+        },
+        {
+          "id": "t29",
+          "text": "李飞飞出生于哪里？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "beijing",
+          "predicted": "beijing",
+          "abstained": false,
+          "correct": true,
+          "score": 0.946,
+          "calibrated": 0.872,
+          "path": [
+            "feifei",
+            "beijing"
+          ]
+        },
+        {
+          "id": "t30",
+          "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "paloalto",
+          "predicted": "paloalto",
+          "abstained": false,
+          "correct": true,
+          "score": 0.986,
+          "calibrated": 0.855,
+          "path": [
+            "imagenet",
+            "feifei",
+            "stanford",
+            "paloalto"
+          ]
+        },
+        {
+          "id": "t31",
+          "text": "深度思维位于哪座城市？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "london",
+          "predicted": "london",
+          "abstained": false,
+          "correct": true,
+          "score": 0.911,
+          "calibrated": 0.86,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t32",
+          "text": "杨立昆任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.987,
+          "calibrated": 0.856,
+          "path": [
+            "lecun",
+            "nyu",
+            "newyork",
+            "usa"
+          ]
+        },
+        {
+          "id": "t33",
+          "text": "命名人工智能的学者出生于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "usa",
+          "predicted": "usa",
+          "abstained": false,
+          "correct": true,
+          "score": 0.831,
+          "calibrated": 0.829,
+          "path": [
+            "ai",
+            "mccarthy",
+            "boston",
+            "usa"
+          ]
+        },
+        {
+          "id": "t34",
+          "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "uk",
+          "predicted": "uk",
+          "abstained": false,
+          "correct": true,
+          "score": 0.844,
+          "calibrated": 0.81,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "london",
+            "uk"
+          ]
+        },
+        {
+          "id": "t35",
+          "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+          "hops": 3,
+          "answerable": true,
+          "gold": "canada",
+          "predicted": "canada",
+          "abstained": false,
+          "correct": true,
+          "score": 0.98,
+          "calibrated": 0.854,
+          "path": [
+            "bengio",
+            "montreal_u",
+            "montreal",
+            "canada"
+          ]
+        },
+        {
+          "id": "t36",
+          "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "losangeles",
+          "predicted": "losangeles",
+          "abstained": false,
+          "correct": true,
+          "score": 0.978,
+          "calibrated": 0.89,
+          "path": [
+            "pearl",
+            "ucla",
+            "losangeles"
+          ]
+        },
+        {
+          "id": "t37",
+          "text": "艾伦·图灵发明了哪一种中文大模型？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.689,
+          "calibrated": 0.042,
+          "path": [
+            "turing",
+            "london",
+            "deepmind",
+            "alphago"
+          ]
+        },
+        {
+          "id": "t38",
+          "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.864,
+          "calibrated": 0.094,
+          "path": [
+            "nobel_physics",
+            "hinton",
+            "turing_award"
+          ]
+        },
+        {
+          "id": "t39",
+          "text": "克劳德·香农出生于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.13,
+          "calibrated": 0.76,
+          "path": [
+            "shannon",
+            "bell"
+          ]
+        },
+        {
+          "id": "t40",
+          "text": "弗兰克·罗森布拉特任职于哪所大学？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.102,
+          "calibrated": 0.763,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t41",
+          "text": "贝尔实验室位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.139,
+          "calibrated": 0.75,
+          "path": [
+            "bell",
+            "shannon",
+            "info_theory"
+          ]
+        },
+        {
+          "id": "t42",
+          "text": "感知机的提出者出生于哪里？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.615,
+          "calibrated": 0.89,
+          "path": [
+            "perceptron",
+            "rosenblatt"
+          ]
+        },
+        {
+          "id": "t43",
+          "text": "深度思维在北京设立的总部在哪条街道？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.791,
+          "calibrated": 0.074,
+          "path": [
+            "deepmind",
+            "london"
+          ]
+        },
+        {
+          "id": "t44",
+          "text": "知识图谱由艾伦·图灵在哪一年提出？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.88,
+          "calibrated": 0.085,
+          "path": [
+            "turing",
+            "turing_test"
+          ]
+        },
+        {
+          "id": "t45",
+          "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.768,
+          "calibrated": 0.815,
+          "path": [
+            "dl",
+            "backprop",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t46",
+          "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+          "hops": 2,
+          "answerable": true,
+          "gold": "hinton",
+          "predicted": "hinton",
+          "abstained": false,
+          "correct": true,
+          "score": 0.83,
+          "calibrated": 0.848,
+          "path": [
+            "nobel_physics",
+            "hinton"
+          ]
+        },
+        {
+          "id": "t47",
+          "text": "弗兰克·罗森布拉特提出了什么模型？",
+          "hops": 1,
+          "answerable": true,
+          "gold": "perceptron",
+          "predicted": "perceptron",
+          "abstained": false,
+          "correct": true,
+          "score": 0.923,
+          "calibrated": 0.914,
+          "path": [
+            "rosenblatt",
+            "perceptron"
+          ]
+        },
+        {
+          "id": "t48",
+          "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+          "hops": 0,
+          "answerable": false,
+          "gold": null,
+          "predicted": null,
+          "abstained": true,
+          "correct": true,
+          "score": 0.984,
+          "calibrated": 0.836,
+          "path": [
+            "turing_test",
+            "turing",
+            "cambridge_u",
+            "cambridge_uk"
+          ]
+        }
+      ]
+    }
+  }
+}

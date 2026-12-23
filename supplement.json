@@ -1,0 +1,4596 @@
+{
+  "summary": {
+    "node": "v22.23.1",
+    "overlap": [
+      {
+        "id": "t27",
+        "split": "test",
+        "text": "提出图灵测试的学者出生于哪个国家？",
+        "answerId": "uk",
+        "hops": 3,
+        "answerable": true
+      }
+    ],
+    "isolated": [
+      "A星搜索",
+      "遗传算法"
+    ],
+    "original": {
+      "direct": {
+        "size": 48,
+        "hits": 8,
+        "rejected": 0,
+        "correct": 8
+      },
+      "bfs": {
+        "size": 48,
+        "hits": 31,
+        "rejected": 5,
+        "correct": 36
+      },
+      "greedy": {
+        "size": 48,
+        "hits": 36,
+        "rejected": 5,
+        "correct": 41
+      },
+      "astar": {
+        "size": 48,
+        "hits": 38,
+        "rejected": 4,
+        "correct": 42
+      },
+      "mcts": {
+        "size": 48,
+        "hits": 38,
+        "rejected": 4,
+        "correct": 42
+      },
+      "ga": {
+        "size": 48,
+        "hits": 37,
+        "rejected": 5,
+        "correct": 42
+      },
+      "hybrid": {
+        "size": 48,
+        "hits": 38,
+        "rejected": 4,
+        "correct": 42
+      },
+      "hybrid_calibrated": {
+        "size": 48,
+        "hits": 39,
+        "rejected": 9,
+        "correct": 48
+      }
+    },
+    "filtered": [
+      {
+        "size": 47,
+        "hits": 37,
+        "rejected": 4,
+        "correct": 41
+      },
+      {
+        "size": 47,
+        "hits": 38,
+        "rejected": 9,
+        "correct": 47
+      },
+      {
+        "size": 47,
+        "hits": 38,
+        "rejected": 9,
+        "correct": 47
+      }
+    ],
+    "thresholdChanges": [],
+    "rewrite": [
+      {
+        "size": 4,
+        "hits": 4,
+        "rejected": 0,
+        "correct": 4
+      },
+      {
+        "size": 4,
+        "hits": 2,
+        "rejected": 0,
+        "correct": 2
+      },
+      {
+        "size": 4,
+        "hits": 2,
+        "rejected": 0,
+        "correct": 2
+      }
+    ],
+    "rewriteRejected": 4,
+    "rewriteWrong": 0
+  },
+  "modified": [
+    {
+      "id": "t01",
+      "text": "杨立昆的出生地是哪座城市？",
+      "hops": 1,
+      "gold": "paris",
+      "pred": "paris",
+      "correct": true,
+      "prob": 0.871518414693539,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "杨立昆 —出生于→ 巴黎"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "london"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "hinton",
+          "london"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "bengio",
+          "paris"
+        ]
+      ]
+    },
+    {
+      "id": "t03",
+      "text": "哪个数据集是李飞飞构建的？",
+      "hops": 1,
+      "gold": "imagenet",
+      "pred": "imagenet",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "李飞飞 —研发→ ImageNet"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "imagenet",
+          "cv"
+        ],
+        [
+          "feifei",
+          "imagenet",
+          "cv",
+          "cnn"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "lisp"
+        ]
+      ]
+    },
+    {
+      "id": "t07",
+      "text": "中国的首都是哪座城市？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.9161189403699992,
+      "reason": "答案由图谱路径支撑，校准概率 0.92 达到阈值 0.30。",
+      "path": [
+        "中国 —首都是→ 北京"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t11",
+      "text": "图灵奖是以谁命名的？",
+      "hops": 1,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": 0.8750057274988112,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.30。",
+      "path": [
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "hassabis"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t16",
+      "text": "李飞飞任教的大学在哪个城市？",
+      "hops": 2,
+      "gold": "paloalto",
+      "pred": null,
+      "correct": false,
+      "prob": 0.8348065013015131,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "stanford",
+          "mccarthy"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng"
+        ],
+        [
+          "feifei",
+          "beijing",
+          "china"
+        ]
+      ]
+    },
+    {
+      "id": "t18",
+      "text": "图灵测试的提出者出生于哪里？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8516775209127911,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "uk"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "cambridge_u",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t20",
+      "text": "研发AlphaGo的机构坐落在哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": null,
+      "correct": false,
+      "prob": 0.07147862933622674,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题中的“坐落”无法链接到图谱。",
+      "path": [
+        "AlphaGo —研发者是→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "deepmind",
+          "london"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t23",
+      "text": "多伦多大学在哪个国家？",
+      "hops": 2,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8490673674288174,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "toronto_u",
+          "hinton",
+          "turing_award"
+        ],
+        [
+          "toronto_u",
+          "hinton",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t28",
+      "text": "辛顿任教的大学在哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": null,
+      "correct": false,
+      "prob": 0.8294098260962194,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "杰弗里·辛顿 —任职于→ 多伦多大学",
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "turing_award",
+          "bengio",
+          "montreal_u"
+        ],
+        [
+          "hinton",
+          "google",
+          "deepmind",
+          "hassabis"
+        ],
+        [
+          "hinton",
+          "google",
+          "deepmind",
+          "alphago"
+        ]
+      ]
+    },
+    {
+      "id": "t30",
+      "text": "ImageNet的构建者任教的大学位于哪座城市？",
+      "hops": 3,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": 0.8544495520603463,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "ng"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "mccarthy"
+        ]
+      ]
+    },
+    {
+      "id": "t32",
+      "text": "杨立昆任教的大学在哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": null,
+      "correct": false,
+      "prob": 0.8246484091902784,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "杨立昆 —任职于→ 纽约大学",
+        "纽约大学 —位于→ 纽约",
+        "纽约 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "nyu",
+          "newyork",
+          "minsky"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "manchester_u"
+        ],
+        [
+          "lecun",
+          "paris",
+          "france"
+        ]
+      ]
+    },
+    {
+      "id": "t35",
+      "text": "本吉奥任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8537444161622851,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学",
+        "蒙特利尔大学 —位于→ 蒙特利尔",
+        "蒙特利尔 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "france"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "nyu"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "hinton",
+          "google"
+        ]
+      ]
+    }
+  ],
+  "full": [
+    {
+      "id": "t01",
+      "text": "杨立昆出生于哪里？",
+      "hops": 1,
+      "gold": "paris",
+      "pred": "paris",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "杨立昆 —出生于→ 巴黎"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "hinton",
+          "london"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t02",
+      "text": "约书亚·本吉奥任职于哪所大学？",
+      "hops": 1,
+      "gold": "montreal_u",
+      "pred": "montreal_u",
+      "correct": true,
+      "prob": 0.883324380011978,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.30。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "lecun",
+          "nyu"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "nyu"
+        ]
+      ]
+    },
+    {
+      "id": "t03",
+      "text": "李飞飞构建了什么数据集？",
+      "hops": 1,
+      "gold": "imagenet",
+      "pred": "imagenet",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "李飞飞 —研发→ ImageNet"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "imagenet",
+          "cv"
+        ],
+        [
+          "feifei",
+          "imagenet",
+          "cv",
+          "cnn"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "lisp"
+        ]
+      ]
+    },
+    {
+      "id": "t04",
+      "text": "约翰·霍普菲尔德提出了什么网络？",
+      "hops": 1,
+      "gold": "hopfield_net",
+      "pred": "hopfield_net",
+      "correct": true,
+      "prob": 0.8941055440457994,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.30。",
+      "path": [
+        "约翰·霍普菲尔德 —提出→ 霍普菲尔德网络"
+      ],
+      "alternatives": [
+        [
+          "hopfield",
+          "nobel_physics"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "turing_award"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "backprop"
+        ]
+      ]
+    },
+    {
+      "id": "t05",
+      "text": "朱迪亚·珀尔研发了什么模型？",
+      "hops": 1,
+      "gold": "bayes_net",
+      "pred": "bayes_net",
+      "correct": true,
+      "prob": 0.906926328880217,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.30。",
+      "path": [
+        "朱迪亚·珀尔 —研发→ 贝叶斯网络"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv"
+        ],
+        [
+          "pearl",
+          "ucla"
+        ]
+      ]
+    },
+    {
+      "id": "t06",
+      "text": "蒂姆·伯纳斯-李提出了什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": 0.8672668963391628,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "蒂姆·伯纳斯-李 —提出→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "berners",
+          "semantic_web",
+          "kg"
+        ],
+        [
+          "berners",
+          "semantic_web",
+          "kg",
+          "ke"
+        ],
+        [
+          "berners",
+          "mit",
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t07",
+      "text": "中国的首都是哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.9202486678843457,
+      "reason": "答案由图谱路径支撑，校准概率 0.92 达到阈值 0.30。",
+      "path": [
+        "中国 —首都是→ 北京"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t08",
+      "text": "百度位于哪座城市？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8719099524567441,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "baidu",
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "baidu",
+          "ng",
+          "london"
+        ],
+        [
+          "baidu",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t09",
+      "text": "AlphaGo使用了什么搜索方法？",
+      "hops": 1,
+      "gold": "mcts",
+      "pred": "mcts",
+      "correct": true,
+      "prob": 0.9085282485844164,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.30。",
+      "path": [
+        "AlphaGo —使用→ 蒙特卡洛树搜索"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind"
+        ],
+        [
+          "alphago",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t10",
+      "text": "卷积神经网络属于哪个领域？",
+      "hops": 1,
+      "gold": "cv",
+      "pred": "cv",
+      "correct": true,
+      "prob": 0.9096796237986456,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.30。",
+      "path": [
+        "卷积神经网络 —属于领域→ 计算机视觉"
+      ],
+      "alternatives": [
+        [
+          "cnn",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t11",
+      "text": "图灵奖命名源自谁？",
+      "hops": 1,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": 0.8750057274988112,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.30。",
+      "path": [
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "hassabis"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t12",
+      "text": "检索增强生成用于什么目标？",
+      "hops": 1,
+      "gold": "hallucination",
+      "pred": "hallucination",
+      "correct": true,
+      "prob": 0.9156664130094778,
+      "reason": "答案由图谱路径支撑，校准概率 0.92 达到阈值 0.30。",
+      "path": [
+        "检索增强生成 —用于→ 幻觉抑制"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t13",
+      "text": "赫伯特·西蒙任职于哪所大学？",
+      "hops": 1,
+      "gold": "cmu",
+      "pred": "cmu",
+      "correct": true,
+      "prob": 0.883324380011978,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.30。",
+      "path": [
+        "赫伯特·西蒙 —任职于→ 卡内基梅隆大学"
+      ],
+      "alternatives": [
+        [
+          "simon",
+          "logic_theorist",
+          "newell",
+          "cmu"
+        ],
+        [
+          "simon",
+          "logic_theorist"
+        ]
+      ]
+    },
+    {
+      "id": "t14",
+      "text": "约翰·麦卡锡设计了什么语言？",
+      "hops": 1,
+      "gold": "lisp",
+      "pred": "lisp",
+      "correct": true,
+      "prob": 0.8769592949704809,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.30。",
+      "path": [
+        "约翰·麦卡锡 —研发→ LISP"
+      ],
+      "alternatives": [
+        [
+          "mccarthy",
+          "stanford",
+          "feifei",
+          "imagenet"
+        ],
+        [
+          "mccarthy",
+          "mit",
+          "berners",
+          "semantic_web"
+        ],
+        [
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t15",
+      "text": "杰弗里·辛顿出生于哪里？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "杰弗里·辛顿 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "bengio",
+          "paris"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t16",
+      "text": "李飞飞任教的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": 0.8603536069394447,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.30。",
+      "path": [
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t17",
+      "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8475509724995466,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "德米斯·哈萨比斯 —任职于→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hassabis",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t18",
+      "text": "提出图灵测试的学者出生于哪里？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8507099382228923,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "uk"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "cambridge_u",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t19",
+      "text": "构建ImageNet的学者出生于哪里？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8509684680038965,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford"
+        ]
+      ]
+    },
+    {
+      "id": "t20",
+      "text": "研发AlphaGo的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8482482266718973,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "AlphaGo —研发者是→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "deepmind",
+          "london"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t21",
+      "text": "辛顿获得的图灵奖命名源自谁？",
+      "hops": 2,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": 0.848002984179518,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "杰弗里·辛顿 —获得→ 图灵奖",
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing"
+        ],
+        [
+          "turing_award",
+          "hinton"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t22",
+      "text": "知识图谱源于什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": 0.8941925787372206,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.30。",
+      "path": [
+        "知识图谱 —源于→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "kg",
+          "ke"
+        ]
+      ]
+    },
+    {
+      "id": "t23",
+      "text": "多伦多大学位于哪个国家？",
+      "hops": 2,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8500775125674784,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton",
+          "london",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t24",
+      "text": "吴恩达任职的中国公司位于哪座城市？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8543652892444507,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "吴恩达 —任职于→ 百度",
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "ng",
+          "stanford",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "ng",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t25",
+      "text": "马文·明斯基任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "cambridge_us",
+      "pred": "cambridge_us",
+      "correct": true,
+      "prob": 0.8612455138971032,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.30。",
+      "path": [
+        "马文·明斯基 —任职于→ 麻省理工学院",
+        "麻省理工学院 —位于→ 剑桥市"
+      ],
+      "alternatives": [
+        [
+          "minsky",
+          "mit",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "minsky",
+          "mit",
+          "berners",
+          "london"
+        ],
+        [
+          "minsky",
+          "newyork",
+          "usa",
+          "cambridge_us"
+        ]
+      ]
+    },
+    {
+      "id": "t26",
+      "text": "反向传播支撑了哪一类学习方法？",
+      "hops": 1,
+      "gold": "dl",
+      "pred": "dl",
+      "correct": true,
+      "prob": 0.8919432736049832,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.30。",
+      "path": [
+        "反向传播 —支撑→ 深度学习"
+      ],
+      "alternatives": [
+        [
+          "backprop",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "nobel_physics"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "toronto_u",
+          "toronto"
+        ]
+      ]
+    },
+    {
+      "id": "t27",
+      "text": "提出图灵测试的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": 0.8158141399783249,
+      "reason": "答案由图谱路径支撑，校准概率 0.82 达到阈值 0.30。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —位于→ 英国"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "hinton"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t28",
+      "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8414825231482703,
+      "reason": "答案由图谱路径支撑，校准概率 0.84 达到阈值 0.30。",
+      "path": [
+        "杰弗里·辛顿 —任职于→ 多伦多大学",
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "google",
+          "mountainview",
+          "usa"
+        ],
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "google",
+          "deepmind",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t29",
+      "text": "李飞飞出生于哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.30。",
+      "path": [
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t30",
+      "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+      "hops": 3,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": 0.8548748163989285,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "mccarthy"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t31",
+      "text": "深度思维位于哪座城市？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8602127543396602,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.30。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "deepmind",
+          "google",
+          "mountainview"
+        ]
+      ]
+    },
+    {
+      "id": "t32",
+      "text": "杨立昆任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": 0.8556069336375519,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.30。",
+      "path": [
+        "杨立昆 —任职于→ 纽约大学",
+        "纽约大学 —位于→ 纽约",
+        "纽约 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "nyu",
+          "newyork",
+          "minsky"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "manchester_u"
+        ]
+      ]
+    },
+    {
+      "id": "t33",
+      "text": "命名人工智能的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": 0.8285504597929501,
+      "reason": "答案由图谱路径支撑，校准概率 0.83 达到阈值 0.30。",
+      "path": [
+        "人工智能 —命名者是→ 约翰·麦卡锡",
+        "约翰·麦卡锡 —出生于→ 波士顿",
+        "波士顿 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "ai",
+          "mccarthy",
+          "stanford"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "lisp"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "mit",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t34",
+      "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+      "hops": 2,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": 0.8095906067644941,
+      "reason": "答案由图谱路径支撑，校准概率 0.81 达到阈值 0.30。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —出生于→ 伦敦",
+        "伦敦 —是首都→ 英国"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "turing"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t35",
+      "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8535625982214613,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学",
+        "蒙特利尔大学 —位于→ 蒙特利尔",
+        "蒙特利尔 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "france"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "paris"
+        ]
+      ]
+    },
+    {
+      "id": "t36",
+      "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "losangeles",
+      "pred": "losangeles",
+      "correct": true,
+      "prob": 0.8896387951460593,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.30。",
+      "path": [
+        "朱迪亚·珀尔 —任职于→ 加州大学洛杉矶分校",
+        "加州大学洛杉矶分校 —位于→ 洛杉矶"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv",
+          "israel"
+        ],
+        [
+          "pearl",
+          "telaviv"
+        ]
+      ]
+    },
+    {
+      "id": "t37",
+      "text": "艾伦·图灵发明了哪一种中文大模型？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.04204602889036012,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“中文大模型”。",
+      "path": [
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —所在地包含→ 深度思维",
+        "深度思维 —研发→ AlphaGo"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "turing_award",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "london",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "turing_award",
+          "lecun",
+          "cnn"
+        ]
+      ]
+    },
+    {
+      "id": "t38",
+      "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.09363838934022675,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题中的“哪一项”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —获得→ 图灵奖"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hopfield",
+          "hopfield_net"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "google"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "toronto_u"
+        ]
+      ]
+    },
+    {
+      "id": "t39",
+      "text": "克劳德·香农出生于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7603590041381451,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "克劳德·香农 —任职于→ 贝尔实验室"
+      ],
+      "alternatives": [
+        [
+          "shannon",
+          "info_theory"
+        ]
+      ]
+    },
+    {
+      "id": "t40",
+      "text": "弗兰克·罗森布拉特任职于哪所大学？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7634106992826718,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t41",
+      "text": "贝尔实验室位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7496212281885355,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "贝尔实验室 —任职者包括→ 克劳德·香农",
+        "克劳德·香农 —提出→ 信息论"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t42",
+      "text": "感知机的提出者出生于哪里？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.8903318003588505,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "感知机 —提出者是→ 弗兰克·罗森布拉特"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t43",
+      "text": "深度思维在北京设立的总部在哪条街道？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.07391259054222955,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“街道”；问题中的“哪条街道”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t44",
+      "text": "知识图谱由艾伦·图灵在哪一年提出？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.0853562153805319,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“哪一年”；问题中的“由哪一年”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "艾伦·图灵 —提出→ 图灵测试"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "turing",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "turing",
+          "manchester_u",
+          "manchester",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t45",
+      "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "hinton",
+      "correct": true,
+      "prob": 0.8152446752293977,
+      "reason": "答案由图谱路径支撑，校准概率 0.82 达到阈值 0.30。",
+      "path": [
+        "深度学习 —依赖于→ 反向传播",
+        "反向传播 —研发者是→ 杰弗里·辛顿"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton"
+        ],
+        [
+          "toronto_u",
+          "hinton",
+          "backprop",
+          "rumelhart"
+        ],
+        [
+          "dl",
+          "backprop",
+          "rumelhart"
+        ]
+      ]
+    },
+    {
+      "id": "t46",
+      "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "hinton",
+      "correct": true,
+      "prob": 0.8480425618058273,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.30。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "ng"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t47",
+      "text": "弗兰克·罗森布拉特提出了什么模型？",
+      "hops": 1,
+      "gold": "perceptron",
+      "pred": "perceptron",
+      "correct": true,
+      "prob": 0.9135190329662971,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.30。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t48",
+      "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.8358492320067712,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。存在得分接近的不同答案，问题在当前图谱中不唯一。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —任职于→ 剑桥大学",
+        "剑桥大学 —位于→ 剑桥"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "deepmind"
+        ]
+      ]
+    }
+  ],
+  "noThreshold": [
+    {
+      "id": "t01",
+      "text": "杨立昆出生于哪里？",
+      "hops": 1,
+      "gold": "paris",
+      "pred": "paris",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "杨立昆 —出生于→ 巴黎"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "hinton",
+          "london"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t02",
+      "text": "约书亚·本吉奥任职于哪所大学？",
+      "hops": 1,
+      "gold": "montreal_u",
+      "pred": "montreal_u",
+      "correct": true,
+      "prob": 0.883324380011978,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.00。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "lecun",
+          "nyu"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "nyu"
+        ]
+      ]
+    },
+    {
+      "id": "t03",
+      "text": "李飞飞构建了什么数据集？",
+      "hops": 1,
+      "gold": "imagenet",
+      "pred": "imagenet",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "李飞飞 —研发→ ImageNet"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "imagenet",
+          "cv"
+        ],
+        [
+          "feifei",
+          "imagenet",
+          "cv",
+          "cnn"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "lisp"
+        ]
+      ]
+    },
+    {
+      "id": "t04",
+      "text": "约翰·霍普菲尔德提出了什么网络？",
+      "hops": 1,
+      "gold": "hopfield_net",
+      "pred": "hopfield_net",
+      "correct": true,
+      "prob": 0.8941055440457994,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.00。",
+      "path": [
+        "约翰·霍普菲尔德 —提出→ 霍普菲尔德网络"
+      ],
+      "alternatives": [
+        [
+          "hopfield",
+          "nobel_physics"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "turing_award"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "backprop"
+        ]
+      ]
+    },
+    {
+      "id": "t05",
+      "text": "朱迪亚·珀尔研发了什么模型？",
+      "hops": 1,
+      "gold": "bayes_net",
+      "pred": "bayes_net",
+      "correct": true,
+      "prob": 0.906926328880217,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.00。",
+      "path": [
+        "朱迪亚·珀尔 —研发→ 贝叶斯网络"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv"
+        ],
+        [
+          "pearl",
+          "ucla"
+        ]
+      ]
+    },
+    {
+      "id": "t06",
+      "text": "蒂姆·伯纳斯-李提出了什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": 0.8672668963391628,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "蒂姆·伯纳斯-李 —提出→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "berners",
+          "semantic_web",
+          "kg"
+        ],
+        [
+          "berners",
+          "semantic_web",
+          "kg",
+          "ke"
+        ],
+        [
+          "berners",
+          "mit",
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t07",
+      "text": "中国的首都是哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.9202486678843457,
+      "reason": "答案由图谱路径支撑，校准概率 0.92 达到阈值 0.00。",
+      "path": [
+        "中国 —首都是→ 北京"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t08",
+      "text": "百度位于哪座城市？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8719099524567441,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "baidu",
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "baidu",
+          "ng",
+          "london"
+        ],
+        [
+          "baidu",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t09",
+      "text": "AlphaGo使用了什么搜索方法？",
+      "hops": 1,
+      "gold": "mcts",
+      "pred": "mcts",
+      "correct": true,
+      "prob": 0.9085282485844164,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.00。",
+      "path": [
+        "AlphaGo —使用→ 蒙特卡洛树搜索"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind"
+        ],
+        [
+          "alphago",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t10",
+      "text": "卷积神经网络属于哪个领域？",
+      "hops": 1,
+      "gold": "cv",
+      "pred": "cv",
+      "correct": true,
+      "prob": 0.9096796237986456,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.00。",
+      "path": [
+        "卷积神经网络 —属于领域→ 计算机视觉"
+      ],
+      "alternatives": [
+        [
+          "cnn",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t11",
+      "text": "图灵奖命名源自谁？",
+      "hops": 1,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": 0.8750057274988112,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.00。",
+      "path": [
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "hassabis"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t12",
+      "text": "检索增强生成用于什么目标？",
+      "hops": 1,
+      "gold": "hallucination",
+      "pred": "hallucination",
+      "correct": true,
+      "prob": 0.9156664130094778,
+      "reason": "答案由图谱路径支撑，校准概率 0.92 达到阈值 0.00。",
+      "path": [
+        "检索增强生成 —用于→ 幻觉抑制"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t13",
+      "text": "赫伯特·西蒙任职于哪所大学？",
+      "hops": 1,
+      "gold": "cmu",
+      "pred": "cmu",
+      "correct": true,
+      "prob": 0.883324380011978,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.00。",
+      "path": [
+        "赫伯特·西蒙 —任职于→ 卡内基梅隆大学"
+      ],
+      "alternatives": [
+        [
+          "simon",
+          "logic_theorist",
+          "newell",
+          "cmu"
+        ],
+        [
+          "simon",
+          "logic_theorist"
+        ]
+      ]
+    },
+    {
+      "id": "t14",
+      "text": "约翰·麦卡锡设计了什么语言？",
+      "hops": 1,
+      "gold": "lisp",
+      "pred": "lisp",
+      "correct": true,
+      "prob": 0.8769592949704809,
+      "reason": "答案由图谱路径支撑，校准概率 0.88 达到阈值 0.00。",
+      "path": [
+        "约翰·麦卡锡 —研发→ LISP"
+      ],
+      "alternatives": [
+        [
+          "mccarthy",
+          "stanford",
+          "feifei",
+          "imagenet"
+        ],
+        [
+          "mccarthy",
+          "mit",
+          "berners",
+          "semantic_web"
+        ],
+        [
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t15",
+      "text": "杰弗里·辛顿出生于哪里？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "杰弗里·辛顿 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "bengio",
+          "paris"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t16",
+      "text": "李飞飞任教的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": 0.8603536069394447,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.00。",
+      "path": [
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t17",
+      "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8475509724995466,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "德米斯·哈萨比斯 —任职于→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hassabis",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t18",
+      "text": "提出图灵测试的学者出生于哪里？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8507099382228923,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "uk"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "cambridge_u",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t19",
+      "text": "构建ImageNet的学者出生于哪里？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8509684680038965,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford"
+        ]
+      ]
+    },
+    {
+      "id": "t20",
+      "text": "研发AlphaGo的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8482482266718973,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "AlphaGo —研发者是→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "deepmind",
+          "london"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t21",
+      "text": "辛顿获得的图灵奖命名源自谁？",
+      "hops": 2,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": 0.848002984179518,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "杰弗里·辛顿 —获得→ 图灵奖",
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing"
+        ],
+        [
+          "turing_award",
+          "hinton"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t22",
+      "text": "知识图谱源于什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": 0.8941925787372206,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.00。",
+      "path": [
+        "知识图谱 —源于→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "kg",
+          "ke"
+        ]
+      ]
+    },
+    {
+      "id": "t23",
+      "text": "多伦多大学位于哪个国家？",
+      "hops": 2,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8500775125674784,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton",
+          "london",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t24",
+      "text": "吴恩达任职的中国公司位于哪座城市？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8543652892444507,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "吴恩达 —任职于→ 百度",
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "ng",
+          "stanford",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "ng",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t25",
+      "text": "马文·明斯基任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "cambridge_us",
+      "pred": "cambridge_us",
+      "correct": true,
+      "prob": 0.8612455138971032,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.00。",
+      "path": [
+        "马文·明斯基 —任职于→ 麻省理工学院",
+        "麻省理工学院 —位于→ 剑桥市"
+      ],
+      "alternatives": [
+        [
+          "minsky",
+          "mit",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "minsky",
+          "mit",
+          "berners",
+          "london"
+        ],
+        [
+          "minsky",
+          "newyork",
+          "usa",
+          "cambridge_us"
+        ]
+      ]
+    },
+    {
+      "id": "t26",
+      "text": "反向传播支撑了哪一类学习方法？",
+      "hops": 1,
+      "gold": "dl",
+      "pred": "dl",
+      "correct": true,
+      "prob": 0.8919432736049832,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.00。",
+      "path": [
+        "反向传播 —支撑→ 深度学习"
+      ],
+      "alternatives": [
+        [
+          "backprop",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "nobel_physics"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "toronto_u",
+          "toronto"
+        ]
+      ]
+    },
+    {
+      "id": "t27",
+      "text": "提出图灵测试的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": 0.8158141399783249,
+      "reason": "答案由图谱路径支撑，校准概率 0.82 达到阈值 0.00。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —位于→ 英国"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "hinton"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t28",
+      "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8414825231482703,
+      "reason": "答案由图谱路径支撑，校准概率 0.84 达到阈值 0.00。",
+      "path": [
+        "杰弗里·辛顿 —任职于→ 多伦多大学",
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "google",
+          "mountainview",
+          "usa"
+        ],
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "google",
+          "deepmind",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t29",
+      "text": "李飞飞出生于哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": 0.8720255709647186,
+      "reason": "答案由图谱路径支撑，校准概率 0.87 达到阈值 0.00。",
+      "path": [
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t30",
+      "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+      "hops": 3,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": 0.8548748163989285,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "mccarthy"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t31",
+      "text": "深度思维位于哪座城市？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": 0.8602127543396602,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.00。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "deepmind",
+          "google",
+          "mountainview"
+        ]
+      ]
+    },
+    {
+      "id": "t32",
+      "text": "杨立昆任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": 0.8556069336375519,
+      "reason": "答案由图谱路径支撑，校准概率 0.86 达到阈值 0.00。",
+      "path": [
+        "杨立昆 —任职于→ 纽约大学",
+        "纽约大学 —位于→ 纽约",
+        "纽约 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "nyu",
+          "newyork",
+          "minsky"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "manchester_u"
+        ]
+      ]
+    },
+    {
+      "id": "t33",
+      "text": "命名人工智能的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": 0.8285504597929501,
+      "reason": "答案由图谱路径支撑，校准概率 0.83 达到阈值 0.00。",
+      "path": [
+        "人工智能 —命名者是→ 约翰·麦卡锡",
+        "约翰·麦卡锡 —出生于→ 波士顿",
+        "波士顿 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "ai",
+          "mccarthy",
+          "stanford"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "lisp"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "mit",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t34",
+      "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+      "hops": 2,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": 0.8095906067644941,
+      "reason": "答案由图谱路径支撑，校准概率 0.81 达到阈值 0.00。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —出生于→ 伦敦",
+        "伦敦 —是首都→ 英国"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "turing"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t35",
+      "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": 0.8535625982214613,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学",
+        "蒙特利尔大学 —位于→ 蒙特利尔",
+        "蒙特利尔 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "france"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "paris"
+        ]
+      ]
+    },
+    {
+      "id": "t36",
+      "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "losangeles",
+      "pred": "losangeles",
+      "correct": true,
+      "prob": 0.8896387951460593,
+      "reason": "答案由图谱路径支撑，校准概率 0.89 达到阈值 0.00。",
+      "path": [
+        "朱迪亚·珀尔 —任职于→ 加州大学洛杉矶分校",
+        "加州大学洛杉矶分校 —位于→ 洛杉矶"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv",
+          "israel"
+        ],
+        [
+          "pearl",
+          "telaviv"
+        ]
+      ]
+    },
+    {
+      "id": "t37",
+      "text": "艾伦·图灵发明了哪一种中文大模型？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.04204602889036012,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“中文大模型”。",
+      "path": [
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —所在地包含→ 深度思维",
+        "深度思维 —研发→ AlphaGo"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "turing_award",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "london",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "turing_award",
+          "lecun",
+          "cnn"
+        ]
+      ]
+    },
+    {
+      "id": "t38",
+      "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.09363838934022675,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题中的“哪一项”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —获得→ 图灵奖"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hopfield",
+          "hopfield_net"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "google"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "toronto_u"
+        ]
+      ]
+    },
+    {
+      "id": "t39",
+      "text": "克劳德·香农出生于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7603590041381451,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "克劳德·香农 —任职于→ 贝尔实验室"
+      ],
+      "alternatives": [
+        [
+          "shannon",
+          "info_theory"
+        ]
+      ]
+    },
+    {
+      "id": "t40",
+      "text": "弗兰克·罗森布拉特任职于哪所大学？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7634106992826718,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t41",
+      "text": "贝尔实验室位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.7496212281885355,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "贝尔实验室 —任职者包括→ 克劳德·香农",
+        "克劳德·香农 —提出→ 信息论"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t42",
+      "text": "感知机的提出者出生于哪里？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.8903318003588505,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "感知机 —提出者是→ 弗兰克·罗森布拉特"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t43",
+      "text": "深度思维在北京设立的总部在哪条街道？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.07391259054222955,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“街道”；问题中的“哪条街道”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t44",
+      "text": "知识图谱由艾伦·图灵在哪一年提出？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.0853562153805319,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。问题包含图谱未覆盖的条件“哪一年”；问题中的“由哪一年”无法链接到图谱；问题中的约束实体没有出现在证据路径上。",
+      "path": [
+        "艾伦·图灵 —提出→ 图灵测试"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "turing",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "turing",
+          "manchester_u",
+          "manchester",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t45",
+      "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "hinton",
+      "correct": true,
+      "prob": 0.8152446752293977,
+      "reason": "答案由图谱路径支撑，校准概率 0.82 达到阈值 0.00。",
+      "path": [
+        "深度学习 —依赖于→ 反向传播",
+        "反向传播 —研发者是→ 杰弗里·辛顿"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton"
+        ],
+        [
+          "toronto_u",
+          "hinton",
+          "backprop",
+          "rumelhart"
+        ],
+        [
+          "dl",
+          "backprop",
+          "rumelhart"
+        ]
+      ]
+    },
+    {
+      "id": "t46",
+      "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "hinton",
+      "correct": true,
+      "prob": 0.8480425618058273,
+      "reason": "答案由图谱路径支撑，校准概率 0.85 达到阈值 0.00。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "ng"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t47",
+      "text": "弗兰克·罗森布拉特提出了什么模型？",
+      "hops": 1,
+      "gold": "perceptron",
+      "pred": "perceptron",
+      "correct": true,
+      "prob": 0.9135190329662971,
+      "reason": "答案由图谱路径支撑，校准概率 0.91 达到阈值 0.00。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t48",
+      "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": 0.8358492320067712,
+      "reason": "证据不足，系统拒绝作答以抑制幻觉。存在得分接近的不同答案，问题在当前图谱中不唯一。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —任职于→ 剑桥大学",
+        "剑桥大学 —位于→ 剑桥"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "deepmind"
+        ]
+      ]
+    }
+  ],
+  "hybrid": [
+    {
+      "id": "t01",
+      "text": "杨立昆出生于哪里？",
+      "hops": 1,
+      "gold": "paris",
+      "pred": "paris",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "杨立昆 —出生于→ 巴黎"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "hinton",
+          "london"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t02",
+      "text": "约书亚·本吉奥任职于哪所大学？",
+      "hops": 1,
+      "gold": "montreal_u",
+      "pred": "montreal_u",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "lecun",
+          "nyu"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "nyu"
+        ]
+      ]
+    },
+    {
+      "id": "t03",
+      "text": "李飞飞构建了什么数据集？",
+      "hops": 1,
+      "gold": "imagenet",
+      "pred": "imagenet",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "李飞飞 —研发→ ImageNet"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "imagenet",
+          "cv"
+        ],
+        [
+          "feifei",
+          "imagenet",
+          "cv",
+          "cnn"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "lisp"
+        ]
+      ]
+    },
+    {
+      "id": "t04",
+      "text": "约翰·霍普菲尔德提出了什么网络？",
+      "hops": 1,
+      "gold": "hopfield_net",
+      "pred": "hopfield_net",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "约翰·霍普菲尔德 —提出→ 霍普菲尔德网络"
+      ],
+      "alternatives": [
+        [
+          "hopfield",
+          "nobel_physics"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "turing_award"
+        ],
+        [
+          "hopfield",
+          "nobel_physics",
+          "hinton",
+          "backprop"
+        ]
+      ]
+    },
+    {
+      "id": "t05",
+      "text": "朱迪亚·珀尔研发了什么模型？",
+      "hops": 1,
+      "gold": "bayes_net",
+      "pred": "bayes_net",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "朱迪亚·珀尔 —研发→ 贝叶斯网络"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv"
+        ],
+        [
+          "pearl",
+          "ucla"
+        ]
+      ]
+    },
+    {
+      "id": "t06",
+      "text": "蒂姆·伯纳斯-李提出了什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "蒂姆·伯纳斯-李 —提出→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "berners",
+          "semantic_web",
+          "kg"
+        ],
+        [
+          "berners",
+          "semantic_web",
+          "kg",
+          "ke"
+        ],
+        [
+          "berners",
+          "mit",
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t07",
+      "text": "中国的首都是哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "中国 —首都是→ 北京"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t08",
+      "text": "百度位于哪座城市？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "baidu",
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "baidu",
+          "ng",
+          "london"
+        ],
+        [
+          "baidu",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t09",
+      "text": "AlphaGo使用了什么搜索方法？",
+      "hops": 1,
+      "gold": "mcts",
+      "pred": "mcts",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "AlphaGo —使用→ 蒙特卡洛树搜索"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind"
+        ],
+        [
+          "alphago",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t10",
+      "text": "卷积神经网络属于哪个领域？",
+      "hops": 1,
+      "gold": "cv",
+      "pred": "cv",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "卷积神经网络 —属于领域→ 计算机视觉"
+      ],
+      "alternatives": [
+        [
+          "cnn",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t11",
+      "text": "图灵奖命名源自谁？",
+      "hops": 1,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "hassabis"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_award",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t12",
+      "text": "检索增强生成用于什么目标？",
+      "hops": 1,
+      "gold": "hallucination",
+      "pred": "hallucination",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "检索增强生成 —用于→ 幻觉抑制"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t13",
+      "text": "赫伯特·西蒙任职于哪所大学？",
+      "hops": 1,
+      "gold": "cmu",
+      "pred": "cmu",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "赫伯特·西蒙 —任职于→ 卡内基梅隆大学"
+      ],
+      "alternatives": [
+        [
+          "simon",
+          "logic_theorist",
+          "newell",
+          "cmu"
+        ],
+        [
+          "simon",
+          "logic_theorist"
+        ]
+      ]
+    },
+    {
+      "id": "t14",
+      "text": "约翰·麦卡锡设计了什么语言？",
+      "hops": 1,
+      "gold": "lisp",
+      "pred": "lisp",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "约翰·麦卡锡 —研发→ LISP"
+      ],
+      "alternatives": [
+        [
+          "mccarthy",
+          "stanford",
+          "feifei",
+          "imagenet"
+        ],
+        [
+          "mccarthy",
+          "mit",
+          "berners",
+          "semantic_web"
+        ],
+        [
+          "mccarthy",
+          "dartmouth_conf"
+        ]
+      ]
+    },
+    {
+      "id": "t15",
+      "text": "杰弗里·辛顿出生于哪里？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "杰弗里·辛顿 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "bengio",
+          "paris"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "turing",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t16",
+      "text": "李飞飞任教的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t17",
+      "text": "德米斯·哈萨比斯任职的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "德米斯·哈萨比斯 —任职于→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "hassabis",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "hassabis",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t18",
+      "text": "提出图灵测试的学者出生于哪里？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "uk"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "cambridge_u",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t19",
+      "text": "构建ImageNet的学者出生于哪里？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford"
+        ]
+      ]
+    },
+    {
+      "id": "t20",
+      "text": "研发AlphaGo的机构位于哪座城市？",
+      "hops": 2,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "AlphaGo —研发者是→ 深度思维",
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "alphago",
+          "deepmind",
+          "google",
+          "mountainview"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "deepmind",
+          "london"
+        ],
+        [
+          "alphago",
+          "hassabis",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t21",
+      "text": "辛顿获得的图灵奖命名源自谁？",
+      "hops": 2,
+      "gold": "turing",
+      "pred": "turing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "杰弗里·辛顿 —获得→ 图灵奖",
+        "图灵奖 —命名源自→ 艾伦·图灵"
+      ],
+      "alternatives": [
+        [
+          "turing_award",
+          "turing"
+        ],
+        [
+          "turing_award",
+          "hinton"
+        ],
+        [
+          "hinton",
+          "turing_award",
+          "lecun"
+        ]
+      ]
+    },
+    {
+      "id": "t22",
+      "text": "知识图谱源于什么设想？",
+      "hops": 1,
+      "gold": "semantic_web",
+      "pred": "semantic_web",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "知识图谱 —源于→ 语义网"
+      ],
+      "alternatives": [
+        [
+          "kg",
+          "ke"
+        ]
+      ]
+    },
+    {
+      "id": "t23",
+      "text": "多伦多大学位于哪个国家？",
+      "hops": 2,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "toronto_u",
+          "hinton",
+          "london",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t24",
+      "text": "吴恩达任职的中国公司位于哪座城市？",
+      "hops": 2,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "吴恩达 —任职于→ 百度",
+        "百度 —位于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "ng",
+          "stanford",
+          "paloalto"
+        ],
+        [
+          "ng",
+          "stanford",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "ng",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t25",
+      "text": "马文·明斯基任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "cambridge_us",
+      "pred": "cambridge_us",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "马文·明斯基 —任职于→ 麻省理工学院",
+        "麻省理工学院 —位于→ 剑桥市"
+      ],
+      "alternatives": [
+        [
+          "minsky",
+          "mit",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "minsky",
+          "mit",
+          "berners",
+          "london"
+        ],
+        [
+          "minsky",
+          "newyork",
+          "usa",
+          "cambridge_us"
+        ]
+      ]
+    },
+    {
+      "id": "t26",
+      "text": "反向传播支撑了哪一类学习方法？",
+      "hops": 1,
+      "gold": "dl",
+      "pred": "dl",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "反向传播 —支撑→ 深度学习"
+      ],
+      "alternatives": [
+        [
+          "backprop",
+          "hinton",
+          "toronto_u"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "nobel_physics"
+        ],
+        [
+          "backprop",
+          "hinton",
+          "toronto_u",
+          "toronto"
+        ]
+      ]
+    },
+    {
+      "id": "t27",
+      "text": "提出图灵测试的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —位于→ 英国"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "ng"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "hinton"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t28",
+      "text": "杰弗里·辛顿任教的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "杰弗里·辛顿 —任职于→ 多伦多大学",
+        "多伦多大学 —位于→ 多伦多",
+        "多伦多 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "google",
+          "mountainview",
+          "usa"
+        ],
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "hinton",
+          "google",
+          "deepmind",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t29",
+      "text": "李飞飞出生于哪里？",
+      "hops": 1,
+      "gold": "beijing",
+      "pred": "beijing",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "李飞飞 —出生于→ 北京"
+      ],
+      "alternatives": [
+        [
+          "feifei",
+          "beijing",
+          "china"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "mccarthy",
+          "boston"
+        ],
+        [
+          "feifei",
+          "stanford",
+          "ng",
+          "london"
+        ]
+      ]
+    },
+    {
+      "id": "t30",
+      "text": "构建ImageNet的学者任教的大学位于哪座城市？",
+      "hops": 3,
+      "gold": "paloalto",
+      "pred": "paloalto",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "ImageNet —研发者是→ 李飞飞",
+        "李飞飞 —任职于→ 斯坦福大学",
+        "斯坦福大学 —位于→ 帕洛阿尔托"
+      ],
+      "alternatives": [
+        [
+          "imagenet",
+          "feifei",
+          "beijing"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "mccarthy"
+        ],
+        [
+          "imagenet",
+          "feifei",
+          "stanford",
+          "ng"
+        ]
+      ]
+    },
+    {
+      "id": "t31",
+      "text": "深度思维位于哪座城市？",
+      "hops": 1,
+      "gold": "london",
+      "pred": "london",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "deepmind",
+          "google",
+          "mountainview"
+        ]
+      ]
+    },
+    {
+      "id": "t32",
+      "text": "杨立昆任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "杨立昆 —任职于→ 纽约大学",
+        "纽约大学 —位于→ 纽约",
+        "纽约 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "lecun",
+          "paris",
+          "france"
+        ],
+        [
+          "lecun",
+          "nyu",
+          "newyork",
+          "minsky"
+        ],
+        [
+          "lecun",
+          "turing_award",
+          "turing",
+          "manchester_u"
+        ]
+      ]
+    },
+    {
+      "id": "t33",
+      "text": "命名人工智能的学者出生于哪个国家？",
+      "hops": 3,
+      "gold": "usa",
+      "pred": "usa",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "人工智能 —命名者是→ 约翰·麦卡锡",
+        "约翰·麦卡锡 —出生于→ 波士顿",
+        "波士顿 —位于→ 美国"
+      ],
+      "alternatives": [
+        [
+          "ai",
+          "mccarthy",
+          "stanford"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "lisp"
+        ],
+        [
+          "ai",
+          "mccarthy",
+          "mit",
+          "berners"
+        ]
+      ]
+    },
+    {
+      "id": "t34",
+      "text": "获得诺贝尔物理学奖的辛顿出生于哪个国家？",
+      "hops": 2,
+      "gold": "uk",
+      "pred": "uk",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —出生于→ 伦敦",
+        "伦敦 —是首都→ 英国"
+      ],
+      "alternatives": [
+        [
+          "hinton",
+          "london",
+          "uk"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "turing"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ]
+      ]
+    },
+    {
+      "id": "t35",
+      "text": "约书亚·本吉奥任职的大学位于哪个国家？",
+      "hops": 3,
+      "gold": "canada",
+      "pred": "canada",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "约书亚·本吉奥 —任职于→ 蒙特利尔大学",
+        "蒙特利尔大学 —位于→ 蒙特利尔",
+        "蒙特利尔 —位于→ 加拿大"
+      ],
+      "alternatives": [
+        [
+          "bengio",
+          "paris",
+          "france"
+        ],
+        [
+          "bengio",
+          "turing_award",
+          "lecun",
+          "paris"
+        ]
+      ]
+    },
+    {
+      "id": "t36",
+      "text": "朱迪亚·珀尔任职的大学位于哪座城市？",
+      "hops": 2,
+      "gold": "losangeles",
+      "pred": "losangeles",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "朱迪亚·珀尔 —任职于→ 加州大学洛杉矶分校",
+        "加州大学洛杉矶分校 —位于→ 洛杉矶"
+      ],
+      "alternatives": [
+        [
+          "pearl",
+          "telaviv",
+          "israel"
+        ],
+        [
+          "pearl",
+          "telaviv"
+        ]
+      ]
+    },
+    {
+      "id": "t37",
+      "text": "艾伦·图灵发明了哪一种中文大模型？",
+      "hops": 0,
+      "gold": null,
+      "pred": "alphago",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "艾伦·图灵 —出生于→ 伦敦",
+        "伦敦 —所在地包含→ 深度思维",
+        "深度思维 —研发→ AlphaGo"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "turing_award",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "london",
+          "hinton",
+          "backprop"
+        ],
+        [
+          "turing",
+          "turing_award",
+          "lecun",
+          "cnn"
+        ]
+      ]
+    },
+    {
+      "id": "t38",
+      "text": "赫伯特·西蒙获得的诺贝尔物理学奖对应哪一项成果？",
+      "hops": 0,
+      "gold": null,
+      "pred": "turing_award",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —获得→ 图灵奖"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hopfield",
+          "hopfield_net"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "google"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "toronto_u"
+        ]
+      ]
+    },
+    {
+      "id": "t39",
+      "text": "克劳德·香农出生于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": null,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "克劳德·香农 —任职于→ 贝尔实验室"
+      ],
+      "alternatives": [
+        [
+          "shannon",
+          "info_theory"
+        ]
+      ]
+    },
+    {
+      "id": "t40",
+      "text": "弗兰克·罗森布拉特任职于哪所大学？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": null,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t41",
+      "text": "贝尔实验室位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": null,
+      "reason": "候选路径得分低于最低要求（0.42），系统拒绝作答。",
+      "path": [
+        "贝尔实验室 —任职者包括→ 克劳德·香农",
+        "克劳德·香农 —提出→ 信息论"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t42",
+      "text": "感知机的提出者出生于哪里？",
+      "hops": 0,
+      "gold": null,
+      "pred": null,
+      "correct": true,
+      "prob": null,
+      "reason": "候选答案不符合识别出的类型约束，系统拒绝作答。",
+      "path": [
+        "感知机 —提出者是→ 弗兰克·罗森布拉特"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t43",
+      "text": "深度思维在北京设立的总部在哪条街道？",
+      "hops": 0,
+      "gold": null,
+      "pred": "london",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "深度思维 —位于→ 伦敦"
+      ],
+      "alternatives": [
+        [
+          "deepmind",
+          "london",
+          "uk"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "deepmind",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ]
+      ]
+    },
+    {
+      "id": "t44",
+      "text": "知识图谱由艾伦·图灵在哪一年提出？",
+      "hops": 0,
+      "gold": null,
+      "pred": "turing_test",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "艾伦·图灵 —提出→ 图灵测试"
+      ],
+      "alternatives": [
+        [
+          "turing",
+          "london",
+          "uk",
+          "manchester"
+        ],
+        [
+          "turing",
+          "london",
+          "uk",
+          "cambridge_uk"
+        ],
+        [
+          "turing",
+          "manchester_u",
+          "manchester",
+          "uk"
+        ]
+      ]
+    },
+    {
+      "id": "t45",
+      "text": "支撑深度学习的算法由哪位任职于多伦多大学的学者推广？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "hinton",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "多伦多大学 —任职者包括→ 杰弗里·辛顿"
+      ],
+      "alternatives": [
+        [
+          "dl",
+          "backprop",
+          "hinton"
+        ],
+        [
+          "toronto_u",
+          "hinton",
+          "backprop",
+          "rumelhart"
+        ],
+        [
+          "dl",
+          "backprop",
+          "rumelhart"
+        ]
+      ]
+    },
+    {
+      "id": "t46",
+      "text": "获得诺贝尔物理学奖且出生于伦敦的学者是谁？",
+      "hops": 2,
+      "gold": "hinton",
+      "pred": "ng",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "诺贝尔物理学奖 —授予→ 杰弗里·辛顿",
+        "杰弗里·辛顿 —出生于→ 伦敦",
+        "伦敦 —出生地是→ 吴恩达"
+      ],
+      "alternatives": [
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "hassabis"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "berners"
+        ],
+        [
+          "nobel_physics",
+          "hinton",
+          "london",
+          "turing"
+        ]
+      ]
+    },
+    {
+      "id": "t47",
+      "text": "弗兰克·罗森布拉特提出了什么模型？",
+      "hops": 1,
+      "gold": "perceptron",
+      "pred": "perceptron",
+      "correct": true,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "弗兰克·罗森布拉特 —提出→ 感知机"
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "t48",
+      "text": "提出图灵测试的学者任职的英国大学位于哪座城市？",
+      "hops": 0,
+      "gold": null,
+      "pred": "cambridge_uk",
+      "correct": false,
+      "prob": null,
+      "reason": "答案取自得分最高且满足类型约束的图谱路径。",
+      "path": [
+        "图灵测试 —提出者是→ 艾伦·图灵",
+        "艾伦·图灵 —任职于→ 剑桥大学",
+        "剑桥大学 —位于→ 剑桥"
+      ],
+      "alternatives": [
+        [
+          "turing_test",
+          "turing",
+          "manchester_u",
+          "manchester"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london"
+        ],
+        [
+          "turing_test",
+          "turing",
+          "london",
+          "deepmind"
+        ]
+      ]
+    }
+  ]
+}
