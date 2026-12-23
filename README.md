@@ -2,6 +2,12 @@
 
 中文问答系统，包含推理台、对比实验、图谱浏览与方法说明。服务端在内存中搜索本地图谱，按证据决定作答或拒答。语义引导来自别名、关系词和字符重合度，运行时不需要模型密钥。
 
+## 运行演示（28 秒）
+
+https://github.com/user-attachments/assets/50cafa97-8cf5-4f32-b2c3-56d5c62a5cb0
+
+视频依次展示多跳问答、证据不足时的拒答、方法对比和图谱检索。 [下载 MP4 原片](https://github.com/TheHerta42/zhijing-reasoner/raw/refs/heads/main/public/demo/zhijing-demo.mp4)
+
 ## 启动与复现
 
 在含有 package.json 的目录中运行。实验脚本已用 Node.js 22.23.1 验证，生产服务已用 Node.js 24.14.0 验证。依赖安装需要访问 npm 或已有完整缓存。
